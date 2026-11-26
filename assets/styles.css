@@ -251,11 +251,11 @@ h3 {
 }
 
 .venture-grid,
-.software-grid,
 .detail-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.software-grid,
 .policy-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -390,11 +390,15 @@ h3 {
   background: var(--teal);
 }
 
-.product-card:nth-child(2) .product-icon {
+.product-icon.servush {
+  background: #594477;
+}
+
+.product-icon.mesetlist {
   background: var(--coral);
 }
 
-.product-card:nth-child(3) .product-icon {
+.product-icon.notdriven {
   background: var(--blue);
 }
 
